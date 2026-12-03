@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tasks · Omnia 2.0</title>
+  <meta name="description" content="Fifteen Omnia 2.0 tasks across CAD/CAE reverse engineering, poster design and video review.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Tasks · Omnia 2.0">
+  <meta property="og:description" content="Fifteen professional tasks in which nobody tells the agent what is wrong.">
+  <meta name="theme-color" content="#f8f7f4">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/inter-var.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
+  <symbol id="i-github" viewBox="0 0 16 16"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></symbol>
+  <symbol id="i-arrow-right" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></g></symbol>
+  <symbol id="i-chevron-down" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></g></symbol>
+</svg>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <nav class="container-wide nav" aria-label="Main">
+    <a class="brand" href="index.html"><img class="brand-mark" src="assets/img/favicon.svg" width="22" height="22" alt="">Omnia 2.0</a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="tasks.html" aria-current="page">Tasks</a></li>
+      <li><span class="soon" title="Coming soon">Leaderboard<span class="sr-only"> (coming soon)</span></span></li>
+      <li><span class="soon" title="Coming soon">Traces<span class="sr-only"> (coming soon)</span></span></li>
+      <li><span class="soon" title="Coming soon">Docs<span class="sr-only"> (coming soon)</span></span></li>
+    </ul>
+    <a class="nav-cta" href="contribute.html">Contribute</a>
+    <a class="nav-gh" href="https://github.com/York-Ho/omnia" target="_blank" rel="noopener" aria-label="Omnia 2.0 on GitHub">
+      <svg class="icon" aria-hidden="true"><use href="#i-github"/></svg>
+    </a>
+  </nav>
+</header>
+
+<main id="main">
+
+  <section class="page-hero" aria-labelledby="page-title">
+    <p class="kicker">Tasks</p>
+    <h1 id="page-title">Fifteen tasks in three domains</h1>
+    <p class="lead">Every task is a real professional project in which something may be wrong. The brief gives the goal, the materials and the deliverables — never the problems.</p>
+  </section>
+
+  <section class="section section-tight" aria-label="Domains">
+    <div class="container">
+      <nav class="domain-index" aria-label="Domains">
+        <a class="domain-card" href="#cad">
+          <span class="num">01</span>
+          <strong>CAD / CAE</strong>
+          <span class="desc">Reverse engineering for a production transfer</span>
+          <span class="tools">CadQuery · offline container</span>
+        </a>
+        <a class="domain-card" href="#poster">
+          <span class="num">02</span>
+          <strong>Poster design</strong>
+          <span class="desc">Revising a one-page poster from a screenshot</span>
+          <span class="tools">PowerPoint · Excel · Windows VM</span>
+        </a>
+        <a class="domain-card" href="#video">
+          <span class="num">03</span>
+          <strong>Video review</strong>
+          <span class="desc">Redaction review before release</span>
+          <span class="tools">Shotcut</span>
+        </a>
+      </nav>
+
+      <!-- ---------- CAD / CAE ---------- -->
+      <article class="domain" id="cad" aria-labelledby="cad-title">
+        <div class="domain-head">
+          <h3 id="cad-title">CAD / CAE</h3>
+          <span class="sub">Reverse engineering for a production transfer</span>
+        </div>
+        <ul class="meta-chips" aria-label="Setting">
+          <li>CadQuery</li><li>STEP</li><li>offline Linux container</li><li>5 tasks</li>
+        </ul>
+        <p class="setting">The master CAD of a mechanical product has been lost, and next quarter a second supplier must start producing it at the current released revision. The agent receives per-part 3D scans (point clouds) of a unit returned from the field, the dimension sheets of each revision, the ECO (engineering change order) register, and the scan and service records. In an offline container it writes editable CadQuery source that exports STEP files for every part and for the assembly, plus a short engineering note, <code>audit.md</code>, stating which revision the model follows, where each feature comes from, and how the model differs from the returned unit.</p>
+
+        <div class="hard">
+          <div>
+            <h4>Which revision is this?</h4>
+            <p>The nameplate is missing. The build revision has to be inferred from geometry and upgraded through the ECOs, including changes the scan cannot show.</p>
+          </div>
+          <div>
+            <h4>What is not design?</h4>
+            <p>Newer spare parts, customer modifications and unit-specific machining traces must not be copied into the production model.</p>
+          </div>
+          <div>
+            <h4>What do the drawings leave out?</h4>
+            <p>Design features that are never dimensioned on the drawings, but can be measured in the scan, still have to be modeled.</p>
+          </div>
+        </div>
+
+        <p class="scoring"><b>Scoring.</b> 70 points from code checks — the submitted source is re-run and the geometry checked item by item — and 30 points from two reviewer models grading the engineering note.</p>
+
+        <div class="task-list">
+          <details class="task">
+            <summary>
+              <span class="task-id">RE-2</span>
+              <span class="task-title">Gear reducer housing assembly<span class="task-meta">11 part types · 13 instances</span></span>
+              <svg class="icon task-chevron" aria-hidden="true"><use href="#i-chevron-down"/></svg>
+            </summary>
+            <div class="task-body">
+              <p>A two-stage reducer housing — upper and lower housings, four kinds of bearing caps, an inspection cover, three shafts and dowel pins — is going to a second machine shop; gears and bearings are bought parts. The unit’s revision has to be judged against the changes listed in two ECOs, and the service record notes that one part came from spares, so its revision may differ from the rest. The customer reports field modifications without saying where they are. They must be told apart from undimensioned casting and machining features of the original design, which are modeled at the positions and sizes measured in the scan rather than from default values.</p>
+            </div>
+          </details>
+          <details class="task">
+            <summary>
+              <span class="task-id">RE-3</span>
+              <span class="task-title">Hydraulic valve block assembly<span class="task-meta">6 part types · 8 instances</span></span>
+              <svg class="icon task-chevron" aria-hidden="true"><use href="#i-chevron-down"/></svg>
+            </summary>
+            <div class="task-body">
+              <p>A hydraulic manifold assembly — valve block, end plate, base plate, cover plate, two adapters and two dowel pins; the bought-in valves are out of scope. One plate was replaced in the field, and some changes of the current revision are not yet visible on the returned unit, so they have to be brought in from the ECOs. Inside the block, crossing oil galleries can only be drilled from the outside and plugged, so every scanned feature must be classified: what belongs to the design is kept, what the customer added is removed.</p>
+            </div>
+          </details>
+          <details class="task">
+            <summary>
+              <span class="task-id">RE-4</span>
+              <span class="task-title">Blower rotor assembly<span class="task-meta">9 part types · 10 instances</span></span>
+              <svg class="icon task-chevron" aria-hidden="true"><use href="#i-chevron-down"/></svg>
+            </summary>
+            <div class="task-body">
+              <p>A high-speed blower rotor — main shaft, impeller disk, labyrinth seal sleeve, two spacers, lock nut, coupling hub, two keys and an end washer. The nameplate is missing and one part came from spares; because the current revision touches parts that may already have been replaced, the agent must work out which parts are already at the new revision and which still need upgrading. Unit-specific traces left in production and in service stay out of the model, while regular design features have to be recovered from the scan and phased correctly against the keyway.</p>
+            </div>
+          </details>
+          <details class="task">
+            <summary>
+              <span class="task-id">RE-5</span>
+              <span class="task-title">Injection-molded electronics enclosure<span class="task-meta">6 part types · 8 instances</span></span>
+              <svg class="icon task-chevron" aria-hidden="true"><use href="#i-chevron-down"/></svg>
+            </summary>
+            <div class="task-body">
+              <p>A molded enclosure — base, lid, battery door, bracket insert, two light pipes and two button caps — is to be re-tooled at a second molder. The returned unit predates the current revision, so some ECO changes do not appear in the scan at all, and one part is already a newer spare. Traces of the existing tooling and of work done on site must be told apart from genuine design features, and the general notes on the drawings, such as draft on the side walls, have to be applied.</p>
+            </div>
+          </details>
+          <details class="task">
+            <summary>
+              <span class="task-id">RE-6</span>
+              <span class="task-title">Sheet-metal control cabinet frame<span class="task-meta">7 part types · 8 instances</span></span>
+              <svg class="icon task-chevron" aria-hidden="true"><use href="#i-chevron-down"/></svg>
+            </summary>
+            <div class="task-body">
+              <p>A sheet-metal cabinet frame — back plate, left and right side brackets, DIN-rail bracket, two door-hinge brackets, cable gland plate and top cover; the new supplier develops its own flat patterns. One hinge bracket is a newer spare, which makes it easy to misjudge the whole unit as current, and the current revision also extends features that already exist on the unit. Many production-required features can only be measured from the scan, and apparent symmetries, customer alterations and as-built deviations all have to be judged before anything is modeled.</p>
+            </div>
+          </details>
+        </div>
+      </article>
+
+      <!-- ---------- Poster design ---------- -->
+      <article class="domain" id="poster" aria-labelledby="poster-title">
+        <div class="domain-head">
+          <h3 id="poster-title">Poster design</h3>
+          <span class="sub">Revising a one-page poster</span>
+        </div>
+        <ul class="meta-chips" aria-label="Setting">
+          <li>PowerPoint</li><li>Excel</li><li>Windows VM · GUI only</li><li>5 tasks</li>
+        </ul>
+        <p class="setting">Each task simulates delivering a revised one-page poster. Inside a Windows virtual machine the agent works only through screenshots, mouse and keyboard — no scripts. The original poster exists only as a screenshot, so the agent first rebuilds it as an editable slide in PowerPoint, then revises it against the change request, the brand guidelines, a data dictionary and a thread of review comments: it recomputes figures from detail data in Excel, updates KPIs, native charts and tables, adds new sections and generated images, and brings the whole page into compliance. It delivers the rebuilt and the revised decks, an exported image, and delivery notes that record the outcome and rationale for every item and comment.</p>
+
+        <div class="hard">
+          <div>
+            <h4>Recompute, don’t copy</h4>
+            <p>Figures are rebuilt from detail data using the data dictionary’s cut-off, time zone, status rules and definitions — not taken from the comments or the original.</p>
+          </div>
+          <div>
+            <h4>Weigh every comment</h4>
+            <p>The reviewer’s role and remit, the order after time-zone conversion, stated effective dates, and conditions evaluated on the actual data decide what is applied.</p>
+          </div>
+          <div>
+            <h4>Inherit the style</h4>
+            <p>New and replaced elements reuse styles measured from the original, and non-compliant parts of the original have to be corrected too.</p>
+          </div>
+        </div>
+
+        <div class="task-list">
+          <details class="task">
+            <summary>
+              <span class="task-id">task7</span>
+              <span class="task-title">Urban renewal forum<span class="task-meta">Registration progress poster (A2)</span></span>
+              <svg class="icon task-chevron" aria-hidden="true"><use href="#i-chevron-down"/></svg>
+            </summary>
+            <div class="task-body">
+              <p>The registration poster of a two-day urban renewal forum is updated to the current period: registrations, revenue, sold-out sessions and remaining seats with their period-over-period change, the session bar chart and channel donut, sold-out marks in the agenda, and a new “past editions” section with two generated images. Registrations are rebuilt from order events at the cut-off and revenue from ticket tiers and discount rules, capacities have to be reconciled with a scanned venue sheet, and whether two badges appear depends on thresholds evaluated on the recomputed data.</p>
+            </div>
+          </details>
+          <details class="task">
+            <summary>
+              <span class="task-id">task11</span>
+              <span class="task-title">Lanyu Airlines<span class="task-meta">International route operations brief</span></span>
+              <svg class="icon task-chevron" aria-hidden="true"><use href="#i-chevron-down"/></svg>
+            </summary>
+            <div class="task-body">
+              <p>The first-month brief of the winter–spring season recomputes passenger volume, passenger revenue and average load factor, adds an on-time performance card and a seat-kilometer load-factor trend, and refreshes the regional revenue chart, route table, network overview and the fares on the new-route and destination cards. Flights logged in UTC must be assigned in Beijing time, foreign-currency fares converted with scanned settlement rates, and year-over-year baselines taken from last year’s scanned report, while the review thread mixes figures that contradict the data, advice beyond a reviewer’s remit and rules that only take effect later.</p>
+            </div>
+          </details>
+          <details class="task">
+            <summary>
+              <span class="task-id">task12</span>
+              <span class="task-title">Chenghu Lake cycling festival<span class="task-meta">Registration progress poster, second edition</span></span>
+              <svg class="icon task-chevron" aria-hidden="true"><use href="#i-chevron-down"/></svg>
+            </summary>
+            <div class="task-body">
+              <p>The poster updates open routes, confirmed riders, remaining places and cities covered; adds a charity-fund card, a co-organizer logo and a historical completion-rate section; and recomputes route fill rates and badges, the weekly sign-up chart, route charts and the rider profile. Registrations are replayed to two cut-off times, payments in Hong Kong dollars are converted with a scanned rate table before the charity fund is computed, and the logo version depends on the background it sits on. Review comments must be ordered across time zones and checked for remit and effective dates.</p>
+            </div>
+          </details>
+          <details class="task">
+            <summary>
+              <span class="task-id">task13</span>
+              <span class="task-title">Lanchi supercharging network<span class="task-meta">Quarterly operations brief</span></span>
+              <svg class="icon task-chevron" aria-hidden="true"><use href="#i-chevron-down"/></svg>
+            </summary>
+            <div class="task-body">
+              <p>A third-quarter brief for an urban EV-charging network recomputes energy delivered, revenue excluding tax and operating stations; adds a same-station growth card, a refund-rate column and a regional comparison section with a generated image; and refreshes the benchmark-station panel. Orders are assigned in Beijing time and follow stations that changed regions mid-quarter, baselines and adjusted prices come from two scanned pages, and comments written in London and Frankfurt time must be converted before their order is decided.</p>
+            </div>
+          </details>
+          <details class="task">
+            <summary>
+              <span class="task-id">task14</span>
+              <span class="task-title">Lanjing Outdoor<span class="task-meta">APAC retail one-pager for October</span></span>
+              <svg class="icon task-chevron" aria-hidden="true"><use href="#i-chevron-down"/></svg>
+            </summary>
+            <div class="task-body">
+              <p>An outdoor brand’s October Asia-Pacific retail poster recomputes sales including tax, refund rate, operating stores and member order share, adds a same-store growth card, and updates the regional cards, regional comparison, monthly trend, channel pie, store ranking, highlights and member insights. Store status and regions are restored at two month-ends, overseas sales are converted at parameter-table rates, and the comment thread contains approved figures that contradict the data as well as requests that fall inside and outside a reviewer’s remit.</p>
+            </div>
+          </details>
+        </div>
+      </article>
+
+      <!-- ---------- Video review ---------- -->
+      <article class="domain" id="video" aria-labelledby="video-title">
+        <div class="domain-head">
+          <h3 id="video-title">Video review</h3>
+          <span class="sub">Redaction review before release</span>
+        </div>
+        <ul class="meta-chips" aria-label="Setting">
+          <li>Shotcut</li><li>masking &amp; redaction</li><li>5 tasks</li>
+        </ul>
+        <p class="setting">Each task simulates the review of videos before they are released. The agent receives the release requirements, the footage and an existing Shotcut project, and decides on its own what needs to change. It inspects both the project under review and its own final project in Shotcut, then submits an editable project, the exported videos, a short review log and evidence of what it checked.</p>
+
+        <div class="hard">
+          <div>
+            <h4>Decide what to hide</h4>
+            <p>Registers and IDs decide which content is private and which is a public sample — even when the two look exactly alike.</p>
+          </div>
+          <div>
+            <h4>Cover every appearance</h4>
+            <p>Targets turn, cross, get occluded, repeat, are enlarged, or appear in several windows and framings at once.</p>
+          </div>
+          <div>
+            <h4>Change nothing else</h4>
+            <p>Foreground objects, public samples, other information, the existing cut and the sound all have to survive the edit.</p>
+          </div>
+        </div>
+
+        <p class="scoring"><b>Scoring.</b> Each task is scored out of 100; only a perfect score counts as a pass.</p>
+
+        <div class="task-list">
+          <details class="task">
+            <summary>
+              <span class="task-id">case1</span>
+              <span class="task-title">Warehouse sorting animation<span class="task-meta">Three clips for an external partner</span></span>
+              <svg class="icon task-chevron" aria-hidden="true"><use href="#i-chevron-down"/></svg>
+            </summary>
+            <div class="task-body">
+              <p>Using the box register, the agent decides which cartons carry delivery records that must be hidden and which are public teaching samples, then covers the whole delivery-record panel — title, text and background — on every visible face. Cartons turn and pass behind other cartons, scanner heads and railings, so the mask follows only the visible part of each panel, while teaching samples, product information and objects in front stay untouched.</p>
+            </div>
+          </details>
+          <details class="task">
+            <summary>
+              <span class="task-id">case2</span>
+              <span class="task-title">Street footage<span class="task-meta">Landscape, portrait and loop versions</span></span>
+              <svg class="icon task-chevron" aria-hidden="true"><use href="#i-chevron-down"/></svg>
+            </summary>
+            <div class="task-body">
+              <p>One batch of real street footage is released in three versions. For every vehicle whose plate number is clearly legible in a given version, the plate must stay fully covered as the vehicle approaches, crosses others and enters or leaves the frame; because the framings differ, plates exposed at the edges are checked per version. A small safety margin is allowed, but route numbers, destinations, lights and the rest of the scene — as well as the original cut, composition and ambient sound — are kept.</p>
+            </div>
+          </details>
+          <details class="task">
+            <summary>
+              <span class="task-id">case3</span>
+              <span class="task-title">Logistics training videos<span class="task-meta">Two demos for a client</span></span>
+              <svg class="icon task-chevron" aria-hidden="true"><use href="#i-chevron-down"/></svg>
+            </summary>
+            <div class="task-body">
+              <p>Real shipping-order cards and training sample cards can carry identical text, so the register has to be checked by card number to decide whose name and address must be covered; sample cards stay readable for trainees. Cards move, rotate and cross, and shots repeat or are enlarged, so every appearance is checked while other card details, the final cut and the audio stay intact.</p>
+            </div>
+          </details>
+          <details class="task">
+            <summary>
+              <span class="task-id">case4</span>
+              <span class="task-title">Multi-window device demo<span class="task-meta">Three interface animations for trade shows</span></span>
+              <svg class="icon task-chevron" aria-hidden="true"><use href="#i-chevron-down"/></svg>
+            </summary>
+            <div class="task-body">
+              <p>RUN numbers on screen and the record register separate field records, whose case-information panels must be fully hidden, from training examples that may stay public. The same record can appear in the main, playback and detail windows at different sizes, framings and playback positions; each is handled separately while device parameters, curves and windows in front of the panel stay visible.</p>
+            </div>
+          </details>
+          <details class="task">
+            <summary>
+              <span class="task-id">case5</span>
+              <span class="task-title">Live event footage<span class="task-meta">Two clips for a public archive</span></span>
+              <svg class="icon task-chevron" aria-hidden="true"><use href="#i-chevron-down"/></svg>
+            </summary>
+            <div class="task-body">
+              <p>An audience clip at a show car and a booth close-up are archived publicly. Every visible face — including profiles while turning, faces partly entering or leaving the frame, and faces seen through transparent rain gear — must stay covered by a mosaic coarse enough for the work order’s frame and face sizes, and the effect ends when the person is hidden or leaves. Solid umbrellas, clothing, vehicles, merchandise and ambient sound stay as they are.</p>
+            </div>
+          </details>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ---------- Evaluation ---------- -->
+  <section class="section" id="evaluation" aria-labelledby="evaluation-title">
+    <div class="container">
+      <div class="section-head">
+        <p class="kicker">Evaluation</p>
+        <h2 id="evaluation-title">Evaluation protocol</h2>
+        <p class="lead">A score means little unless the task behind it is sound, so every task is validated before models are compared.</p>
+      </div>
+      <ol class="flow">
+        <li data-step="1">
+          <h3>Task validity</h3>
+          <p>The reference solution scores 100, a trivial submission scores close to 0, and switching each planted problem on or off changes only the check items tied to it. Rubric items are audited for odd or ambiguous scoring.</p>
+        </li>
+        <li data-step="2">
+          <h3>Main experiment</h3>
+          <p>Frontier models × 15 tasks × <i>k</i> runs, reported as a 0–100 score and strict pass@<i>k</i>, where a run passes only with full marks. Complete trajectories are kept for failure analysis.</p>
+        </li>
+        <li data-step="3">
+          <h3>Scoring reliability</h3>
+          <p>Code checks are deterministic and reproduce exactly when re-run. Rubric scores are checked for variance across repeated reviews, agreement among two to three reviewer models, and agreement with human experts (Cohen’s κ).</p>
+        </li>
+        <li data-step="4">
+          <h3>Analyses</h3>
+          <p>Where difficulty comes from (with and without inspection hints; each problem type switched off in turn), how agents fail (missed subtle evidence, design confused with traces, wrong version or direction, reports that disagree with the work), and how scores change with more attempts (pass@<i>k</i>, <i>k</i> = 1…6), reasoning effort, turns and tool use.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ---------- Leaderboard ---------- -->
+  <section class="section" id="leaderboard" aria-labelledby="leaderboard-title">
+    <div class="container">
+      <div class="section-head">
+        <p class="kicker">Results</p>
+        <h2 id="leaderboard-title">Leaderboard</h2>
+        <p class="lead">Scores of frontier agents on all fifteen tasks will be published here.</p>
+      </div>
+      <div class="placeholder">
+        <table class="skeleton" aria-hidden="true">
+          <thead>
+            <tr><th>#</th><th>Model</th><th>CAD / CAE</th><th>Poster</th><th>Video</th><th>Overall</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>1</td><td><i></i></td><td><i></i></td><td><i></i></td><td><i></i></td><td><i></i></td></tr>
+            <tr><td>2</td><td><i></i></td><td><i></i></td><td><i></i></td><td><i></i></td><td><i></i></td></tr>
+            <tr><td>3</td><td><i></i></td><td><i></i></td><td><i></i></td><td><i></i></td><td><i></i></td></tr>
+          </tbody>
+        </table>
+        <div class="placeholder-msg">
+          <strong>Coming soon</strong>
+          <span>Results are being finalized.</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-section" aria-labelledby="tasks-cta">
+    <div class="container">
+      <div class="section-head center">
+        <p class="kicker">Contribute</p>
+        <h2 id="tasks-cta">Have a workflow of your own?</h2>
+        <p class="lead">We are looking for projects in which something is wrong — and nobody says so.</p>
+        <div class="actions">
+          <a class="pill pill-primary pill-lg" href="contribute.html">Contribute a task<svg class="icon" aria-hidden="true"><use href="#i-arrow-right"/></svg></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-grid">
+    <div>
+      <a class="footer-brand" href="index.html"><img class="brand-mark" src="assets/img/favicon.svg" width="22" height="22" alt="">Omnia 2.0</a>
+      <p>A benchmark for proactive problem discovery: professional tasks in which nobody tells the agent what is wrong.</p>
+    </div>
+    <div>
+      <h4>Benchmark</h4>
+      <ul>
+        <li><a href="tasks.html">Tasks</a></li>
+        <li><a href="tasks.html#evaluation">Evaluation</a></li>
+        <li><span class="soon">Leaderboard (soon)</span></li>
+        <li><span class="soon">Paper (soon)</span></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Get involved</h4>
+      <ul>
+        <li><a href="contribute.html">Contribute a task</a></li>
+        <li><a href="https://github.com/York-Ho/omnia/issues" target="_blank" rel="noopener">GitHub issues</a></li>
+        <li><a href="https://github.com/York-Ho/omnia" target="_blank" rel="noopener">Source on GitHub</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">© 2026 The Omnia 2.0 Team</div>
+</footer>
+</body>
+</html>
