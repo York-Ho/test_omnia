@@ -11,10 +11,14 @@
 (function () {
   'use strict';
 
+  // Pages opened from this computer (python -m http.server) talk to a worker
+  // running locally (npx wrangler dev); everywhere else uses the deployed one.
+  var IS_LOCAL = /^(localhost|127\.0\.0\.1)$/.test(window.location.hostname);
+
   var CONFIG = {
-    // URL of the deployed proposal worker. While empty, the form can be filled
-    // in and reviewed but not submitted.
-    endpoint: '',
+    // URL of the deployed proposal worker (e.g. https://omnia-proposals.<account>.workers.dev).
+    // While empty, the live form can be filled in and reviewed but not submitted.
+    endpoint: IS_LOCAL ? 'http://localhost:8787' : 'https://omnia-proposals.omnia-proposal-worker.workers.dev',
     storageKey: 'omnia2.proposal-draft.v2',
     timeoutMs: 20000
   };
