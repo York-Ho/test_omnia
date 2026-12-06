@@ -530,18 +530,19 @@ code, pre, kbd { font-family: var(--mono); }
   padding: 0;
   list-style: none;
 }
-/* the rail runs from the first node to the last: solid through what shipped, hairline beyond */
-.lineage-track::before {
+/* the rail runs node to node, ending on the current one */
+.lineage-step { position: relative; padding: 0 0 22px 40px; }
+.lineage-step:last-child { padding-bottom: 0; }
+.lineage-step::after {
   content: "";
   position: absolute;
   left: 5px;
-  top: 15px;
-  bottom: 15px;
+  top: 14px;
+  bottom: -29px;
   width: 1px;
-  background: linear-gradient(to bottom, var(--ink) 0 58%, var(--line-strong) 58% 100%);
+  background: var(--ink);
 }
-.lineage-step { position: relative; padding: 0 0 26px 40px; }
-.lineage-step:last-child { padding-bottom: 0; }
+.lineage-step:last-child::after { display: none; }
 .lineage-step::before {
   content: "";
   position: absolute;
@@ -556,24 +557,24 @@ code, pre, kbd { font-family: var(--mono); }
 .lineage-step.is-past::before { background: var(--ink); }
 
 .lineage-step.is-current {
-  margin: 2px 0 26px;
-  padding: 18px 18px 18px 58px;
+  margin: 2px 0 0 24px;
+  padding: 18px;
   background: var(--surface);
   border: 1px solid var(--line-strong);
   border-radius: var(--radius);
   box-shadow: var(--shadow-sm);
 }
 .lineage-step.is-current:last-child { padding-bottom: 18px; }
+/* node sits on the rail, level with the card's first line */
 .lineage-step.is-current::before {
-  left: 18px;
-  top: 25px;
+  left: -24px;
+  top: 22px;
   width: 9px;
   height: 9px;
   background: var(--bg);
   border: 0;
   box-shadow: 0 0 0 3px var(--accent) inset;
 }
-.lineage-step.is-next::before { border-style: dashed; }
 
 .lineage-meta {
   display: flex;
@@ -594,7 +595,6 @@ code, pre, kbd { font-family: var(--mono); }
   letter-spacing: .02em;
   font-variant-numeric: tabular-nums;
 }
-.lineage-step.is-next .lineage-version { color: var(--faint); }
 .lineage-badge {
   padding: 1px 7px;
   color: var(--accent);
@@ -653,8 +653,8 @@ code, pre, kbd { font-family: var(--mono); }
   .lineage-grid { grid-template-columns: 1fr; gap: 24px; }
 }
 @media (max-width: 560px) {
-  .lineage-step.is-current { padding-left: 44px; }
-  .lineage-step.is-current::before { left: 14px; }
+  .lineage-step.is-current { margin-left: 16px; }
+  .lineage-step.is-current::before { left: -16px; }
 }
 
 /* ---------- Features (home) ---------- */
